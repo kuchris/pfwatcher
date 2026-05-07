@@ -1,0 +1,12 @@
+<Project Sdk="Dalamud.NET.Sdk/15.0.0">
+  <PropertyGroup>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <AssemblyName>PFWatcher</AssemblyName>
+    <RootNamespace>PFWatcher</RootNamespace>
+    <Version>0.1.0.0</Version>
+    <Description>Party Finder listing and selected-party member inspector.</Description>
+    <IsPackable>false</IsPackable>
+  </PropertyGroup>
+</Project>

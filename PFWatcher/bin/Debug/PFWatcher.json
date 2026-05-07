@@ -1,0 +1,21 @@
+{
+  "Author": "kuchris",
+  "Name": "PF Watcher",
+  "InternalName": "PFWatcher",
+  "AssemblyVersion": "0.1.0.0",
+  "Description": "Development plugin that watches received Party Finder listings, opens a small inspector window, and reads selected listing member content IDs from the game Party Finder agent when available. Slash command: /pfwatcher",
+  "ApplicableVersion": "any",
+  "Tags": [
+    "partyfinder",
+    "pf",
+    "watcher",
+    "dev"
+  ],
+  "DalamudApiLevel": 15,
+  "LoadRequiredState": 0,
+  "LoadSync": false,
+  "CanUnloadAsync": false,
+  "LoadPriority": 0,
+  "Punchline": "Inspect received Party Finder listings and selected listing member IDs.",
+  "AcceptsFeedback": true
+}

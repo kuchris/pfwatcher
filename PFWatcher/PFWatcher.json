@@ -1,0 +1,13 @@
+{
+  "Author": "kuchris",
+  "Name": "PF Watcher",
+  "Punchline": "Inspect received Party Finder listings and selected listing member IDs.",
+  "Description": "Development plugin that watches received Party Finder listings, opens a small inspector window, and reads selected listing member content IDs from the game Party Finder agent when available. Slash command: /pfwatcher",
+  "ApplicableVersion": "any",
+  "Tags": [
+    "partyfinder",
+    "pf",
+    "watcher",
+    "dev"
+  ]
+}

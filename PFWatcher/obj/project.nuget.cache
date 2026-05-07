@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "g5+XxATc3nU=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\kuchris\\Desktop\\github project\\pfwatcher\\PFWatcher\\PFWatcher.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\kuchris\\.nuget\\packages\\dalamudpackager\\15.0.0\\dalamudpackager.15.0.0.nupkg.sha512",
+    "C:\\Users\\kuchris\\.nuget\\packages\\dotnet.reproduciblebuilds\\1.2.39\\dotnet.reproduciblebuilds.1.2.39.nupkg.sha512"
+  ],
+  "logs": []
+}

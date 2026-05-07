@@ -1,0 +1,8 @@
+C:\Users\kuchris\Desktop\github project\pfwatcher\PFWatcher\obj\Debug\PFWatcher.csproj.AssemblyReference.cache
+C:\Users\kuchris\Desktop\github project\pfwatcher\PFWatcher\obj\Debug\PFWatcher.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kuchris\Desktop\github project\pfwatcher\PFWatcher\obj\Debug\PFWatcher.AssemblyInfoInputs.cache
+C:\Users\kuchris\Desktop\github project\pfwatcher\PFWatcher\obj\Debug\PFWatcher.AssemblyInfo.cs
+C:\Users\kuchris\Desktop\github project\pfwatcher\PFWatcher\obj\Debug\PFWatcher.csproj.CoreCompileInputs.cache
+C:\Users\kuchris\Desktop\github project\pfwatcher\PFWatcher\bin\Debug\PFWatcher.deps.json
+C:\Users\kuchris\Desktop\github project\pfwatcher\PFWatcher\bin\Debug\PFWatcher.dll
+C:\Users\kuchris\Desktop\github project\pfwatcher\PFWatcher\obj\Debug\PFWatcher.dll
